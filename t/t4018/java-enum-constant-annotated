@@ -1,0 +1,7 @@
+public enum RIGHT {
+    @SerializedName("one") ONE("one"),
+    @Deprecated @SerializedName("two") TWO("two"),
+    @Deprecated THREE(3, bar(3)),
+    // Whatever...
+    ChangeMe
+}

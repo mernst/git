@@ -1,0 +1,10 @@
+class MyExample {
+    public void foo(String RIGHT) {
+        /* See
+           [1] Knuth, The Art (1997)
+           and also [2] Knuth (1998)
+           for details. */
+        // Whatever...
+        return ChangeMe;
+    }
+}
