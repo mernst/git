@@ -1,0 +1,12 @@
+class MyExample {
+    public void foo(String RIGHT) {
+        @SuppressWarnings("unchecked") var record = bar();
+        record = baz();
+        record += qux();
+        forEach(
+            record -> {
+            });
+        // Whatever...
+        return ChangeMe;
+    }
+}
